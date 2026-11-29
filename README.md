@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-iOS%20%7C%20iPadOS-black?style=flat-square&logo=apple" alt="Platform" />
   <img src="https://img.shields.io/badge/Swift-SwiftUI%20%26%20SwiftData-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
-  <img src="https://img.shields.io/badge/License-AGPLv3-blue?style=flat-square" alt="License" />
+  <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=flat-square" alt="License" />
 </p>
 
 <p align="center">
@@ -32,4 +32,4 @@ App Store 대신 사이드로딩을 통해 기기에 직접 설치할 수 있습
 2. **SideStore**, **AltStore**, 또는 **LiveContainer**를 사용해 설치합니다.
 ## License
 
-이 프로젝트는 **GNU AGPLv3** 라이선스 하에 배포됩니다. 무단 비공개 수정 및 스토어 재배포를 금지합니다. 자세한 내용은 [LICENSE](LICENSE)를 참고하세요.
+이 프로젝트는 **All Rights Reserved**로 보호됩니다. 개인 학습 및 사이드로딩 외 상업적 이용과 무단 재배포(스토어 등록 포함)를 엄격히 금지합니다. 자세한 내용은 [LICENSE](LICENSE)를 참고하세요.
