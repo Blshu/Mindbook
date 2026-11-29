@@ -39,6 +39,7 @@ struct QuoteDetailListView: View {
             }
             .onAppear {
                 viewWidth = geo.size.width
+                saveReadingProgress()
             }
             .onChange(of: geo.size.width) { newWidth in
                 let oldItemsPerPage = itemsPerPage
@@ -71,6 +72,7 @@ struct QuoteDetailListView: View {
         }
         .onChange(of: currentIndex) { _ in
             updateLiveActivity()
+            saveReadingProgress()
         }
         .onChange(of: scenePhase) { newPhase in
             if newPhase == .background || newPhase == .inactive {
@@ -238,6 +240,13 @@ struct QuoteDetailListView: View {
             await activity.end(nil, dismissalPolicy: .immediate)
             currentActivity = nil
         }
+    }
+    private func saveReadingProgress() {
+        let quotes = book.sortedQuotes
+        guard !quotes.isEmpty else { return }
+        book.lastReadIndex = min((currentIndex + 1) * itemsPerPage, quotes.count)
+        book.lastReadDate = .now
+        try? modelContext.save()
     }
 }
 
