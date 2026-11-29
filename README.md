@@ -30,11 +30,6 @@ App Store 대신 사이드로딩을 통해 기기에 직접 설치할 수 있습
 
 1. [Releases](https://github.com/Blshu/Mindbook/releases) 페이지에서 최신 `Mindbook.ipa`를 다운로드합니다.
 2. **SideStore**, **AltStore**, 또는 **LiveContainer**를 사용해 설치합니다.
-
-## 후원하기
-
-이 프로젝트가 마음에 드셨거나 개발자가 언젠가 $99를 모아 App Store에 올릴 수 있도록 응원하고 싶다면 [Ko-fi](https://ko-fi.com/blshu)로 커피 한 잔 보태주세요.
-
 ## License
 
 이 프로젝트는 **GNU AGPLv3** 라이선스 하에 배포됩니다. 무단 비공개 수정 및 스토어 재배포를 금지합니다. 자세한 내용은 [LICENSE](LICENSE)를 참고하세요.
