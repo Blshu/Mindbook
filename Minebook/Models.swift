@@ -14,9 +14,16 @@ final class QuoteBook {
     var subtitle: String
     var colorName: String
     var isFavorite: Bool
+    var lastReadIndex: Int = 0 // 마지막으로 읽은 위치 저장!
+    var lastReadDate: Date = Date.now // 가장 최근에 읽은 명언집 찾기용!
     
-    @Relationship(deleteRule: .cascade)
+    @Relationship(deleteRule: .cascade, inverse: \Quote.book)
     var quotes: [Quote]
+    
+    // 항상 order 순서대로 정렬된 명언 배열 반환!
+    var sortedQuotes: [Quote] {
+        quotes.sorted { $0.order < $1.order }
+    }
     
     var accentColor: Color {
         switch colorName {
@@ -42,10 +49,13 @@ final class Quote {
     var text: String
     var author: String
     var isLiked: Bool
+    var order: Int
+    var book: QuoteBook?
     
-    init(text: String, author: String, isLiked: Bool = false) {
+    init(text: String, author: String, isLiked: Bool = false, order: Int = 0) {
         self.text = text
         self.author = author
         self.isLiked = isLiked
+        self.order = order
     }
 }
